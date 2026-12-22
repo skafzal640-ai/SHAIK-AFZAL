@@ -177,7 +177,7 @@
       }
     }, { passive: true });
 
-    const cardSelector = '.hero-panel, .stat-card, .pillar, .p-card, .disc-card, .kpi, .sandbox-card';
+    const cardSelector = '.hero-panel, .stat-card, .pillar, .p-card, .disc-card, .kpi, .sandbox-card, .team-card';
     function bindCardTilt(el) {
       if (el.dataset.cinBound === '1') return;
       el.dataset.cinBound = '1';
