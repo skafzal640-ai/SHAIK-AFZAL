@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CanopyAI — Multimodal Biodiversity Intelligence Platform</title>
+<meta name="description" content="Multimodal AI for biodiversity discovery and unknown-species recognition across the Nilgiri Biosphere Reserve." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/website.css" />
+</head>
+<body class="mode-site">
+<div class="mist"></div>
+
+<!-- ============================================================
+     PUBLIC SHOWCASE WEBSITE
+     ============================================================ -->
+<div class="site-shell" id="site-shell">
+
+  <!-- Sticky Navigation -->
+  <header class="site-nav" id="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="site-brand">
+        <div class="logo">
+          <svg viewBox="0 0 32 32" width="26" height="26"><path d="M16 3C9 9 6 15 6 20a10 10 0 0 0 20 0c0-5-3-11-10-17z" fill="none" stroke="#10B981" stroke-width="2"/><path d="M16 9v18M16 16l-5-4M16 20l6-5" stroke="#10B981" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <div class="brand-name">Canopy<span>AI</span></div>
+          <div class="brand-sub">Nilgiri Biosphere</div>
+        </div>
+      </a>
+
+      <ul class="site-links">
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#network">Field Network</a></li>
+        <li><a href="#pipeline">Pipeline</a></li>
+        <li><a href="#sandbox">Fusion Demo</a></li>
+        <li><a href="#discoveries">Discoveries</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <button class="btn ghost" data-launch="lab">Multimodal Lab</button>
+        <button class="btn primary" data-launch="overview">Launch Platform →</button>
+        <button class="site-burger" id="site-burger" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="#capabilities">Capabilities</a>
+    <a href="#network">Field Network</a>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#sandbox">Fusion Demo</a>
+    <a href="#discoveries">Discoveries</a>
+    <a href="#faq">FAQ</a>
+    <button class="btn primary lg" data-launch="overview">Launch Platform →</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="pulse-dot"></span>
+          OOTY HACKS 2026 · Mission 02 · Beyond the Canopy
+        </div>
+        <h1>Listen to what the forest <span class="grad">has never told us.</span></h1>
+        <p class="hero-lead">
+          CanopyAI fuses bioacoustic spectrograms, infrared camera-trap vision, and ecological priors
+          to identify known wildlife — and surface genuinely unknown species instead of forcing them into the wrong label.
+        </p>
+        <div class="hero-actions">
+          <button class="btn primary lg" data-launch="overview">Explore Live Platform →</button>
+          <button class="btn ghost lg" data-launch="clusters">Open Novelty Explorer ✦</button>
+        </div>
+        <div class="hero-trust">
+          <span><b class="dot known"></b> 15 simulated Nilgiri sensor nodes</span>
+          <span><b class="dot unknown"></b> Open-set anomaly detection</span>
+          <span><b class="dot amber"></b> Explainable AI reasoning</span>
+        </div>
+      </div>
+
+      <!-- Live Telemetry Panel -->
+      <aside class="hero-panel reveal in">
+        <div class="panel-top">
+          <div class="panel-title"><span class="pulse-dot"></span> Active Acoustic Stream</div>
+          <span class="badge">Simulated Demo</span>
+        </div>
+        <div class="hero-wave-wrap">
+          <canvas id="hero-wave"></canvas>
+        </div>
+        <div class="hero-signal-list">
+          <div class="hs-item" data-launch="lab" data-obs="frog">
+            <div>
+              <b>Unidentified Amphibian Call #04</b>
+              <small>A06 Emerald Valley · 1,720 m · 94% RH</small>
+            </div>
+            <div class="hs-score" style="color:#C084FC">0.88 nov</div>
+          </div>
+          <div class="hs-item" data-launch="lab" data-obs="thrush">
+            <div>
+              <b>Malabar Whistling Thrush</b>
+              <small>A04 Mukurthi Stream · Dawn chorus</small>
+            </div>
+            <div class="hs-score" style="color:#10B981">93% conf</div>
+          </div>
+          <div class="hs-item" data-launch="lab" data-obs="canopy">
+            <div>
+              <b>Unknown Canopy Trill #11</b>
+              <small>A08 Kotagiri Shola · Occlusion 71%</small>
+            </div>
+            <div class="hs-score" style="color:#F59E0B">review</div>
+          </div>
+        </div>
+        <div class="hero-panel-foot">
+          <span>Click any signal to open it in the Lab</span>
+          <span class="mono">22.05 kHz · IR</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Animated KPI Strip -->
+  <section class="stats-strip">
+    <div class="container stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-num" data-count="128430">0</div>
+        <div class="stat-label">Signals Analysed</div>
+        <div class="stat-sub">Acoustic + visual across 30 days</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num" data-count="47">0</div>
+        <div class="stat-label">Known Species Logged</div>
+        <div class="stat-sub">Of 62 regionally expected taxa</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num violet" data-count="4">0</div>
+        <div class="stat-label">Novel Bio-Clusters</div>
+        <div class="stat-sub">Flagged for expert verification</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-num amber" data-count="61.8" data-decimals="1" data-suffix="%">0%</div>
+        <div class="stat-label">Noise Filtered</div>
+        <div class="stat-sub">Wind, rain &amp; machinery separated</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities -->
+  <section class="section" id="capabilities">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Why CanopyAI</span>
+        <h2>Built for messy cloud forests, not clean lab benchmarks.</h2>
+        <p>Traditional classifiers guess a known species even when a call is distorted by monsoon rain, hidden behind dense shola foliage, or belongs to a taxon nobody has recorded before.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar reveal">
+          <div class="pillar-icon">≋</div>
+          <h3>Occlusion- &amp; Noise-Aware Fusion</h3>
+          <p>Audio encoders, camera-trap vision models, and habitat priors are weighted dynamically by signal quality. When fog blurs a lens or wind swamps a mic, the remaining stream carries the decision.</p>
+        </article>
+        <article class="pillar reveal">
+          <div class="pillar-icon violet">✦</div>
+          <h3>Open-Set Novelty Discovery</h3>
+          <p>Instead of closed-set softmax guessing, self-supervised embeddings measure distance to known prototypes. Clean, distant clusters surface automatically as candidate novel species.</p>
+        </article>
+        <article class="pillar reveal">
+          <div class="pillar-icon amber">▤</div>
+          <h3>Explainable Ecological Priors</h3>
+          <p>Every classification ships with human-readable evidence — frequency bands, occlusion tags, elevation plausibility, and recommended next steps — ready for export as a scientific report.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Field Network Split -->
+  <section class="section section-alt" id="network">
+    <div class="container split-grid">
+      <div class="media-frame reveal">
+        <img src="assets/field-station.svg" alt="CanopyAI solar bioacoustic recorder and infrared camera-trap in the Nilgiri shola forest" />
+        <div class="media-badge">
+          <div>
+            <b>Nilgiri Biosphere Sensor Grid</b>
+            <small>9 bioacoustic recorders · 6 camera traps · 1,380–2,580 m</small>
+          </div>
+          <span class="badge ok">Online</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="sec-kicker">Field Network</span>
+        <h2 style="font-family:'Space Grotesk',var(--font);font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-.8px;margin-bottom:14px;">Continuous monitoring across shola valleys and montane ridges.</h2>
+        <p style="color:var(--muted);font-size:15.5px;">Deployed across simulated habitats from Doddabetta Ridge to Coonoor Ghat, the network captures overlapping dawn choruses, nocturnal amphibian calls, and low-light mammal sightings — while flagging illegal chainsaw activity inside protected buffer zones.</p>
+        <ul class="check-list">
+          <li><i>✓</i><span><strong>Source separation at the edge:</strong> strips wind rumble (0–600 Hz) and broadband rain speckle without erasing faint calls.</span></li>
+          <li><i>✓</i><span><strong>Multi-caller untangling:</strong> detects overlapping vocalisations such as thrush whistles layered over laughingthrush trills.</span></li>
+          <li><i>✓</i><span><strong>Conservation alerts:</strong> isolates 240 Hz harmonic chainsaw stacks near buffer zones and routes them to rangers.</span></li>
+        </ul>
+        <button class="btn primary lg" data-launch="overview">Open Nilgiri Bio-Map →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Stage Pipeline -->
+  <section class="section" id="pipeline">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <span class="sec-kicker violet">Architecture</span>
+        <h2>From raw forest signal to verified insight in four stages.</h2>
+        <p>Every incoming sample flows through the same transparent pipeline — try running a simulated capture live inside the platform.</p>
+      </div>
+      <div class="pipeline-steps">
+        <div class="p-card reveal" style="--step-col:#10B981">
+          <div class="p-num"><span>01</span><span>◐</span></div>
+          <h3>Preprocessing</h3>
+          <p>Resamples audio to 22.05 kHz mel spectrograms, normalises IR camera frames, and binds elevation, humidity, and time-of-day metadata.</p>
+          <span class="p-tag">audio + IR + meta</span>
+        </div>
+        <div class="p-card reveal" style="--step-col:#38BDF8">
+          <div class="p-num"><span>02</span><span>≋</span></div>
+          <h3>Noise Separation</h3>
+          <p>Separates wind, rain, and machinery harmonics from biological sound so artefacts never masquerade as rare species.</p>
+          <span class="p-tag">+4 to +13 dB SNR</span>
+        </div>
+        <div class="p-card reveal" style="--step-col:#F59E0B">
+          <div class="p-num"><span>03</span><span>⛓</span></div>
+          <h3>Quality-Aware Fusion</h3>
+          <p>Combines audio (0.4), vision (0.4), and ecological prior (0.2), dynamically down-weighting blurred frames or missing streams.</p>
+          <span class="p-tag">re-normalised</span>
+        </div>
+        <div class="p-card reveal" style="--step-col:#A855F7">
+          <div class="p-num"><span>04</span><span>✦</span></div>
+          <h3>Open-Set Check</h3>
+          <p>Novelty ≥ 0.60 flags an Unknown bio-cluster; confidence ≥ 0.72 confirms Known; everything between defers to human experts.</p>
+          <span class="p-tag">explainable XAI</span>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:34px" class="reveal">
+        <button class="btn primary lg" data-launch="overview" data-simulate="true">⚡ Run Live Pipeline Simulation</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Fusion Decision Sandbox -->
+  <section class="section section-alt" id="sandbox">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Interactive Demo</span>
+        <h2>Test the open-set fusion rule yourself.</h2>
+        <p>Adjust modality confidences, open-set distance, or toggle camera blur to see exactly how CanopyAI re-weights evidence and decides between Known, Ambiguous, and Unknown.</p>
+      </div>
+      <div class="sandbox-card reveal">
+        <div class="sandbox-grid">
+          <div>
+            <div class="slider-row">
+              <div class="slider-head"><span>Bioacoustic confidence</span><b id="fx-audio-val">0.85</b></div>
+              <input class="fx-range" type="range" id="fx-audio" min="0.05" max="0.99" step="0.01" value="0.85" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-head"><span>Camera-trap vision confidence</span><b id="fx-vision-val">0.72</b></div>
+              <input class="fx-range" type="range" id="fx-vision" min="0.05" max="0.99" step="0.01" value="0.72" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-head"><span>Open-set novelty distance (≥ 0.60 = Unknown)</span><b id="fx-nov-val">0.22</b></div>
+              <input class="fx-range" type="range" id="fx-nov" min="0.05" max="0.95" step="0.01" value="0.22" />
+            </div>
+            <label class="switch" style="margin-top:6px">
+              <input type="checkbox" id="fx-blur" /><span></span> Simulate blurred camera-trap image (down-weights vision)
+            </label>
+          </div>
+          <div class="sandbox-result">
+            <div class="core-ring" id="fx-ring"><span>80%</span><small>fused confidence</small></div>
+            <div class="verdict" id="fx-verdict">Known species</div>
+            <p id="fx-explain" class="small muted" style="margin:14px auto 0;max-width:340px"></p>
+            <div class="sandbox-meta">
+              <div>Audio wt<b id="fx-wa">40%</b></div>
+              <div>Vision wt<b id="fx-wi">40%</b></div>
+              <div>Prior wt<b id="fx-wm">20%</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Discoveries -->
+  <section class="section" id="discoveries">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-kicker violet">Featured Observations</span>
+        <h2>Inspect real-world inspired Nilgiri cases.</h2>
+        <p>Jump directly into any observation inside the Multimodal Lab or explore candidate unknown species clusters in UMAP embedding space.</p>
+      </div>
+      <div class="discoveries-grid">
+        <article class="disc-card reveal" style="--dc:#A855F7">
+          <div class="disc-top">
+            <span class="tag" style="--c:#A855F7">Unknown · novel</span>
+            <span class="mono small muted">OBS-0419</span>
+          </div>
+          <h3>Unidentified Amphibian Call #04</h3>
+          <div class="disc-sci">Candidate undescribed anuran</div>
+          <p>Pulsed 2.6–3.9 kHz call at 2.3× the pulse rate of the Ooty Bush Frog. Survives heavy rain filtering with a novel visual embedding.</p>
+          <div class="disc-meta"><span>1,720 m · 94% RH</span><span>nov 0.88</span></div>
+          <button class="btn violet disc-btn" data-launch="lab" data-obs="frog">Inspect in Lab →</button>
+        </article>
+
+        <article class="disc-card reveal" style="--dc:#10B981">
+          <div class="disc-top">
+            <span class="tag" style="--c:#10B981">Known species</span>
+            <span class="mono small muted">OBS-0412</span>
+          </div>
+          <h3>Malabar Whistling Thrush</h3>
+          <div class="disc-sci">Myophonus horsfieldii</div>
+          <p>Rising 1.8–4.2 kHz dawn whistle cleanly separated from an overlapping Nilgiri Laughingthrush trill despite 38% leaf occlusion.</p>
+          <div class="disc-meta"><span>1,850 m · 83% RH</span><span>conf 93%</span></div>
+          <button class="btn disc-btn" data-launch="lab" data-obs="thrush">Inspect in Lab →</button>
+        </article>
+
+        <article class="disc-card reveal" style="--dc:#F59E0B">
+          <div class="disc-top">
+            <span class="tag" style="--c:#F59E0B">Ambiguous · review</span>
+            <span class="mono small muted">OBS-0402</span>
+          </div>
+          <h3>Unknown Canopy Trill #11</h3>
+          <div class="disc-sci">Unresolved passerine</div>
+          <p>High-canopy trill sitting between two flycatcher prototypes with 71% foliage occlusion. Defers to a human expert rather than guessing.</p>
+          <div class="disc-meta"><span>1,790 m · 80% RH</span><span>conf 58%</span></div>
+          <button class="btn disc-btn" data-launch="lab" data-obs="canopy">Inspect in Lab →</button>
+        </article>
+
+        <article class="disc-card reveal" style="--dc:#10B981">
+          <div class="disc-top">
+            <span class="tag" style="--c:#10B981">Known species</span>
+            <span class="mono small muted">OBS-0388</span>
+          </div>
+          <h3>Nilgiri Tahr</h3>
+          <div class="disc-sci">Nilgiritragus hylocrius</div>
+          <p>Strong wind rumble swamps the mic on Mukurthi Grassland, so occlusion-aware fusion relies on clear camera-trap detection of adult and juvenile.</p>
+          <div class="disc-meta"><span>2,350 m · 69% RH</span><span>conf 96%</span></div>
+          <button class="btn disc-btn" data-launch="lab" data-obs="tahr">Inspect in Lab →</button>
+        </article>
+
+        <article class="disc-card reveal" style="--dc:#A855F7">
+          <div class="disc-top">
+            <span class="tag" style="--c:#A855F7">Novel cluster</span>
+            <span class="mono small muted">CLUSTER U3</span>
+          </div>
+          <h3>Unidentified Nocturnal Mammal #02</h3>
+          <div class="disc-sci">Avalanche Shola · 01:00–04:00</div>
+          <p>Infrared frames reveal a slender ~40 cm animal with a ringed tail whose embedding separates from both marten and civet prototypes.</p>
+          <div class="disc-meta"><span>2,100 m · 18 samples</span><span>UMAP u3</span></div>
+          <button class="btn violet disc-btn" data-launch="clusters" data-cluster="u3">Open in Explorer →</button>
+        </article>
+
+        <article class="disc-card reveal" style="--dc:#94A3B8">
+          <div class="disc-top">
+            <span class="tag" style="--c:#94A3B8">Alert · artefact</span>
+            <span class="mono small muted">OBS-0430</span>
+          </div>
+          <h3>Buffer-Zone Chainsaw Alert</h3>
+          <div class="disc-sci">Non-biological threat signature</div>
+          <p>Harmonic 240 Hz stack detected with zero biological structure after separation. Excluded from species counts and escalated as a ranger alert.</p>
+          <div class="disc-meta"><span>2,260 m · A10</span><span>alert</span></div>
+          <button class="btn disc-btn" data-launch="lab" data-obs="noise">Inspect in Lab →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <span class="sec-kicker">FAQ</span>
+        <h2>Questions about the CanopyAI prototype.</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q">Is this running live trained ML models?<span>+</span></button>
+          <div class="faq-a"><p>No — all sensor data, detections, spectrograms, and inference scores in this prototype are simulated client-side to demonstrate the product concept for OOTY HACKS 2026 (Mission 02 · Beyond the Canopy). The architecture is designed so <code>js/data.js</code> can be replaced with real embeddings from BirdNET/Perch and CLIP/DINOv2.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How does CanopyAI avoid confusing noise with unknown species?<span>+</span></button>
+          <div class="faq-a"><p>Before checking novelty, signals pass through wind/rain/machinery separation. Non-biological artefacts like low-frequency wind rumble, broadband rain speckle, and chainsaw harmonics cluster separately and are filtered out of species counts — while still logging human-threat alerts.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I play audio and export scientific reports?<span>+</span></button>
+          <div class="faq-a"><p>Yes. Inside the Multimodal Lab, click <strong>Play</strong> on the spectrogram for synthesised Web Audio playback, click anywhere on the timeline to seek, toggle wind/rain noise stripping, and use <strong>Scientific Report Export</strong> in the top bar to download a printable HTML report.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Does the website work offline without a build step?<span>+</span></button>
+          <div class="faq-a"><p>Yes. Everything runs in pure HTML, CSS, JavaScript, Canvas, and inline SVG artwork with zero external runtime dependencies. Google Fonts enhance typography when online and gracefully fall back to system fonts offline.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Step inside the Nilgiri canopy.</h2>
+        <p>Explore the live Bio-Map, inspect audio spectrograms with Web Audio synthesis, label unknown UMAP clusters, and export a full scientific report.</p>
+        <div class="cta-actions">
+          <button class="btn primary lg" data-launch="overview">Launch Mission Control →</button>
+          <button class="btn ghost lg" data-launch="trends">View Ecological Trends</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="site-brand" style="margin-bottom:12px">
+            <div class="logo">
+              <svg viewBox="0 0 32 32" width="22" height="22"><path d="M16 3C9 9 6 15 6 20a10 10 0 0 0 20 0c0-5-3-11-10-17z" fill="none" stroke="#10B981" stroke-width="2"/><path d="M16 9v18M16 16l-5-4M16 20l6-5" stroke="#10B981" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <div class="brand-name">Canopy<span>AI</span></div>
+              <div class="brand-sub">Biodiversity Intelligence</div>
+            </div>
+          </div>
+          <p class="small muted" style="max-width:300px">Interactive prototype built for <strong>OOTY HACKS 2026 · Mission 02 · Beyond the Canopy</strong>. All detections and model outputs are simulated for demonstration.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><button data-launch="overview">Mission Control</button></li>
+            <li><button data-launch="lab">Multimodal Lab</button></li>
+            <li><button data-launch="clusters">Novelty Explorer</button></li>
+            <li><button data-launch="trends">Ecological Trends</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Website</h4>
+          <ul>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#network">Field Network</a></li>
+            <li><a href="#pipeline">Pipeline</a></li>
+            <li><a href="#sandbox">Fusion Demo</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Highlights</h4>
+          <ul>
+            <li><button data-launch="lab" data-obs="frog">Amphibian Call #04</button></li>
+            <li><button data-launch="lab" data-obs="thrush">Malabar Whistling Thrush</button></li>
+            <li><button data-launch="clusters" data-cluster="u3">Nocturnal Mammal #02</button></li>
+            <li><button data-launch="overview" data-simulate="true">Run Sample Pipeline</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CanopyAI Prototype · Nilgiri Biosphere Reserve Concept</span>
+        <span>Pure HTML · CSS · JS · Canvas · Zero build step</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================================================
+     INTERACTIVE PLATFORM APP (from canopyai.zip)
+     ============================================================ -->
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="logo">
+        <svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3C9 9 6 15 6 20a10 10 0 0 0 20 0c0-5-3-11-10-17z" fill="none" stroke="#10B981" stroke-width="2"/><path d="M16 9v18M16 16l-5-4M16 20l6-5" stroke="#10B981" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </div>
+      <div>
+        <div class="brand-name">Canopy<span>AI</span></div>
+        <div class="brand-sub">Biodiversity Intelligence</div>
+      </div>
+    </div>
+    <button class="back-home" id="btn-back-home">← Back to Website</button>
+    <nav class="nav">
+      <button class="nav-item active" data-view="overview"><i>◉</i><span>Mission Control</span></button>
+      <button class="nav-item" data-view="lab"><i>≋</i><span>Multimodal Lab</span></button>
+      <button class="nav-item" data-view="clusters"><i>✦</i><span>Novelty Explorer</span></button>
+      <button class="nav-item" data-view="trends"><i>▤</i><span>Ecological Trends</span></button>
+    </nav>
+    <div class="side-foot">
+      <div class="legend-title">Signal legend</div>
+      <div class="legend"><b class="dot known"></b> Known species</div>
+      <div class="legend"><b class="dot amber"></b> Ambiguous / low confidence</div>
+      <div class="legend"><b class="dot unknown"></b> Unknown / novel cluster</div>
+      <div class="legend"><b class="dot noise"></b> Environmental noise</div>
+      <div class="event">OOTY HACKS 2026<br/><em>Mission 02 · Beyond the Canopy</em></div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <header class="topbar">
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <div>
+        <h1 id="view-title">Mission Control</h1>
+        <p id="view-sub">Live overview of the Nilgiri Biosphere sensor network</p>
+      </div>
+      <div class="top-actions">
+        <button class="btn ghost" id="btn-export">⬇ Scientific Report Export</button>
+        <button class="btn primary" id="btn-simulate">⚡ Upload / Simulate New Sample</button>
+      </div>
+    </header>
+
+    <!-- ========== OVERVIEW ========== -->
+    <section class="view active" id="view-overview">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid two-one">
+        <div class="card">
+          <div class="card-h"><h3>Nilgiri Bio-Map</h3>
+            <div class="chips" id="map-filters">
+              <button class="chip active" data-f="all">All</button>
+              <button class="chip" data-f="audio">Audio</button>
+              <button class="chip" data-f="camera">Camera</button>
+            </div>
+          </div>
+          <div class="map-wrap"><canvas id="bio-map"></canvas><div class="map-tip" id="map-tip"></div></div>
+          <div class="muted small">Simulated sensor nodes across the Nilgiri Biosphere Reserve — pulsing rings mark active anomalies. Click a node for details.</div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>Priority Investigation Queue</h3><span class="badge" id="queue-count"></span></div>
+          <div class="queue" id="queue"></div>
+        </div>
+      </div>
+      <div class="card" id="node-detail" hidden></div>
+    </section>
+
+    <!-- ========== LAB ========== -->
+    <section class="view" id="view-lab">
+      <div class="lab-bar card slim">
+        <label>Observation
+          <select id="obs-select"></select>
+        </label>
+        <div class="muted small" id="obs-meta"></div>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <div class="card-h"><h3>Audio Spectrogram</h3>
+            <div class="chips">
+              <label class="switch"><input type="checkbox" id="noise-toggle" /><span></span> Strip wind/rain</label>
+              <button class="chip" id="play-btn">▶ Play</button>
+            </div>
+          </div>
+          <div class="spec-wrap"><canvas id="spectro"></canvas></div>
+          <div class="spec-legend small muted">
+            <span><b class="dot known"></b> Vocalization</span>
+            <span><b class="dot unknown"></b> Unrecognised call</span>
+            <span><b class="dot noise"></b> Wind / rain band</span>
+            <span id="time-readout" class="mono">0.0 s / 12.0 s</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>Camera-Trap Viewer</h3><span class="badge" id="img-state">Clear</span></div>
+          <div class="cam-wrap"><canvas id="camtrap"></canvas></div>
+          <div class="muted small" id="cam-caption"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-h"><h3>Multimodal Fusion Engine</h3>
+          <div class="chips" id="modality-modes">
+            <button class="chip active" data-m="full">Full fusion</button>
+            <button class="chip" data-m="audio">Audio only</button>
+            <button class="chip" data-m="image">Image only</button>
+            <button class="chip" data-m="blur">Image blurred</button>
+          </div>
+        </div>
+        <div class="fusion">
+          <div class="streams" id="streams"></div>
+          <div class="fusion-core">
+            <div class="core-ring" id="core-ring"><span id="core-score">0%</span><small>fused confidence</small></div>
+            <div class="verdict" id="verdict"></div>
+          </div>
+          <div class="xai" id="xai"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CLUSTERS ========== -->
+    <section class="view" id="view-clusters">
+      <div class="grid two-one">
+        <div class="card">
+          <div class="card-h"><h3>Open-Set Embedding Space <small class="muted">(self-supervised · UMAP projection)</small></h3>
+            <div class="chips" id="cluster-filters">
+              <button class="chip active" data-c="all">All</button>
+              <button class="chip" data-c="known">Known</button>
+              <button class="chip" data-c="noise">Artifacts</button>
+              <button class="chip" data-c="unknown">Unknown</button>
+            </div>
+          </div>
+          <div class="scatter-wrap"><canvas id="scatter"></canvas></div>
+          <div class="muted small">Hover to inspect; click a cluster to open its signature. Violet halos mark clusters far from every known-species prototype.</div>
+        </div>
+        <div class="card" id="cluster-panel">
+          <div class="empty">
+            <div class="empty-icon">✦</div>
+            <p>Select a cluster in the embedding space to view its audio/visual signature and label it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TRENDS ========== -->
+    <section class="view" id="view-trends">
+      <div class="grid two">
+        <div class="card"><div class="card-h"><h3>Biodiversity by Elevation</h3><span class="muted small">detections per 100 m band</span></div><canvas id="ch-elev" class="chart"></canvas></div>
+        <div class="card"><div class="card-h"><h3>Activity by Time of Day</h3><span class="muted small">hourly vocal / visual events</span></div><canvas id="ch-time" class="chart"></canvas></div>
+      </div>
+      <div class="grid two">
+        <div class="card"><div class="card-h"><h3>Humidity vs. Species Richness</h3><span class="muted small">each point = one sensor night</span></div><canvas id="ch-hum" class="chart"></canvas></div>
+        <div class="card"><div class="card-h"><h3>Ecological Plausibility Scores</h3><span class="muted small">is this species expected here?</span></div><div id="plaus"></div></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- PIPELINE MODAL -->
+<div class="modal" id="pipeline-modal" hidden>
+  <div class="modal-card">
+    <div class="card-h"><h3>Live Inference Pipeline</h3><button class="chip" id="pipe-close">✕</button></div>
+    <div class="muted small" id="pipe-file">sample_NBR_0412.wav + trap_img_0412.jpg</div>
+    <div class="pipe" id="pipe"></div>
+    <div class="pipe-log mono" id="pipe-log"></div>
+    <div class="pipe-result" id="pipe-result" hidden></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/website.js"></script>
+</body>
+</html>
